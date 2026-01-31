@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script async src="script.js"></script>
+    <style>
+        .light{
+            background-color: white;
+            color: black;
+        }
+        .dark{
+            background-color: black;
+            color: white;
+        }
+        input{
+            display: block;
+        }
+        button{
+            display: block;
+        }
+        .box{
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            gap: 10px;
+        }
+        #input_para{
+            width: 500px;
+            height: 100px;
+            border: 1px solid black;
+            
+        }
+        span{
+            background-color: aquamarine;
+        }
+    </style>
+</head>
+<body class="light">
+    <div class="box">
+        <span>Task 1: Change Text Using JavaScript</span>
+        <h1 id="heading">HTML</h1>
+
+        <span>Task 2: Change Paragraph Text on Button Click</span>
+        <button onclick="changePara()">Change Paragraph</button>
+        <p id="para">
+            This is our first DOM assignment and it will improve our skills in JavaScript as well as in Full Stack Web Development too.
+        </p>
+
+
+        <span>Task 3: Change Background Color on Button Click</span>
+        <button id="btn">Change Background Color</button>
+
+
+        <span>Task 4: Show Alert Message on Button Click</span>
+        <button id="dom-btn">Check DOM</button>
+
+        <span>Task 5: Update Text Using Input Field</span>
+        <input type="text" name="para" id="input" placeholder="input text for change">
+        <button id="input_btn">Update Text</button>
+        <p id="input_para">
+        </p>
+    </div>
+</body>
+</html>
